@@ -1,0 +1,5 @@
+{
+  "node": {
+    "externalPackages": ["@duckdb/node-api"]
+  }
+}
