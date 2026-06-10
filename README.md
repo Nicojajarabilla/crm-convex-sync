@@ -1,4 +1,4 @@
-# convex-sync-duck
+# convex-sync-motherduck
 
 Componente de Convex que replica tablas de Convex hacia **DuckDB** (local o MotherDuck) mediante un pipeline **CDC** (Change Data Capture): snapshot inicial + stream incremental de deltas, con cursores durables, idempotencia y recuperación ante fallos.
 
